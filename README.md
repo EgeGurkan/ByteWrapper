@@ -84,3 +84,20 @@ The generated application will be in the `dist` folder.
 ## Feedback and Contributions
 
 Found a bug or have an idea for an improvement? Feel free to [open an issue](https://github.com/EgeGurkan/ByteWrapper/issues) or submit a pull request.
+
+## Responsible Use
+
+Byte Wrapper is a general-purpose packaging tool intended for legitimate purposes such as distributing your own scripts, files and installers.
+
+- Only package and distribute files that you own or are licensed to redistribute, and comply with the licenses of any third-party software you include.
+- **Do not** use Byte Wrapper to create, disguise or distribute malware, to bypass security software, or to run software on computers without the owner's informed consent. Such use is strictly prohibited and is the sole responsibility of the person who does it.
+- Self-extracting executables may be flagged by antivirus software (false positives). Always test your packages and inform recipients what a package does before they run it.
+
+## Disclaimer
+
+- Byte Wrapper is an independent, non-commercial hobby project. It is **not affiliated with, endorsed by or sponsored by Microsoft Corporation, Igor Pavlov / 7-Zip** or any other third party. "Windows", ".NET" and "7-Zip" are trademarks of their respective owners and are used only to describe compatibility. 7-Zip and the .NET Framework are **not** included in this repository; they are used only if already installed on your system and remain subject to their own licenses.
+- The software is provided **"as is", without warranty of any kind**, express or implied. To the maximum extent permitted by law, the author is not liable for any damages, data loss, security incidents or other liability arising from the use of this software or of any package created with it. The person who creates and distributes a package is solely responsible for its contents and its effects.
+
+## License
+
+Released under the [MIT License](LICENSE) © 2026 ByteWrapper Contributors.
